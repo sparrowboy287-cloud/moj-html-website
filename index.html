@@ -1,103 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
-    name="description" content="A biginner HTML website whit examples of text, links, lists, tables, and forms." />
+      name="description"
+      content="A beginner HTML website with examples of text, links, lists, tables, and forms."
+    />
     <title>Moja prva HTML stranica</title>
-</head>
-   <body>
+  </head>
+  <body>
     <header>
-        <h1>Moja prva HTML stranica</h1>
-        <p>Ja učim kako napraviti website sa HTML.</p>
-        <nav>
-            <a href="#o-nama">O nama</a>
-            <a href="#contact">Kontakt</a>
-            <a href="o-nama.html">O Stanici</a>
-        </nav>
+      <h1>Moja prva HTML stranica</h1>
+      <p>Ja učim kako napraviti website sa HTML.</p>
+      <nav>
+        <a href="#o-nama">O nama</a>
+        <a href="#contact">Kontakt</a>
+        <a href="o-nama.html">O stanici</a>
+      </nav>
     </header>
     <main>
-        <section id="o-nama">
+      <section id="o-nama">
         <!-- Sadržaj glavnog dela kursa -->
         <h2>O ovom kursu</h2>
         <p>HTML daje <strong>strukturu</strong> svakoj web stranici.</p>
         <p>Naučićemo sve <em>korak po korak</em>.</p>
         <p>HTML<br />CSS<br />JavaScript</p>
-        </section>
-        <section>
-            <h2>Teme koje cemo učiti</h2>
-            <ul>
-             <li>HTML</li>
-             <li>CSS</li>
-             <li>JavaScript</li>
-            </ul>
-        </section>
+      </section>
+      <section>
+        <h2>Teme koje ćemo učiti</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </section>
+      <section>
         <h3>Moji koraci u učenju</h3>
         <ol>
-            <li>Pisanje HTML</li>
-            <li>Sačuvati fajl</li>
-            <li>Provera pregledača</li>
+          <li>Pisanje HTML</li>
+          <li>Sačuvati fajl</li>
+          <li>Provera pregledača</li>
         </ol>
-        <p>
-            <a 
-              href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="neotvaranje bez preporuke">Pročitaj MND HTML vodič</a>
-        </p>
-        <section>
-          <h2>Pregled tehnologije</h2>
-          <table>
-            <caption>Osnove web tehnologije</caption>     
-            <thead>
-                <tr>
-                    <th scope="col">Tehnologija</th>
-                    <th scope="col">Svrha</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                <td>HTML</td>
-                <td>Struktura sadrzaja</td>
-                </tr>
-            </tbody>
+      </section>
+      <p>
+        <a
+          href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Pročitaj MDN HTML vodič</a
+        >
+      </p>
+      <section>
+        <h2>Pregled tehnologije</h2>
+        <table>
+          <caption>
+            Osnove web tehnologije
+          </caption>
+          <thead>
             <tr>
-                <td>CSS</td>
-                <td>Stil stranice</td>
+              <th scope="col">Tehnologija</th>
+              <th scope="col">Svrha</th>
             </tr>
-          </table>
-          </section> 
-          <section id="contact">
-            <h2>Kontakt</h2>
-            <from action="#" method="pošta">
-                <p>
-                    <label for="name">Ime</label>
-                    <input type="text" id="name" name="name" required />
-                </p>
-                <p>
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required />
-                </p>
-                <p>
-                    <label for="topic">Tema</label>
-                    <select id="topic" name="topic">
-                        <option value="">Izaberi temu</option>
-                        <option value="html">HTML</option>
-                        <option value="website">Povratak na stranicu</option>
-          </select>              
-                </p>
-                <p>
-                    <label for="message">Poruka:</label><br />
-                    <textarea id="messeage" name="message" rows="5" required></textarea>
-                </p>
-                <p>
-                    <input type="checkbox" id="updates" name="updates"/>
-                    <label for="updates">Pošalji mi ažuriranje web-sajta</label>
-                </p>
-                <button type="submit">Pošalji Poruku</button>                    
-            </from>
-          </section>    
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML</td>
+              <td>Struktura sadržaja</td>
+            </tr>
+            <tr>
+              <td>CSS</td>
+              <td>Stil stranice</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="contact">
+        <h2>Kontakt</h2>
+        <form action="#" method="post">
+          <p>
+            <label for="name">Ime</label>
+            <input type="text" id="name" name="name" required />
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </p>
+          <p>
+            <label for="topic">Tema</label>
+            <select id="topic" name="topic">
+              <option value="">Izaberi temu</option>
+              <option value="html">HTML</option>
+              <option value="website">Povratna informacija</option>
+            </select>
+          </p>
+          <p>
+            <label for="message">Poruka:</label><br />
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </p>
+          <p>
+            <input type="checkbox" id="updates" name="updates" />
+            <label for="updates">Pošalji mi ažuriranje web-sajta</label>
+          </p>
+          <button type="submit">Pošalji Poruku</button>
+        </form>
+      </section>
     </main>
     <footer>
-        <p>Napravljeno tokom učenja HTML.</p>
+      <p>Napravljeno tokom učenja HTML.</p>
     </footer>
-   </body>
+  </body>
 </html>
