@@ -1,0 +1,125 @@
+:root {
+  --pozadina: #12121c;
+  --kartica: #1e1e2e;
+  --tekst: #ffffff;
+  --akcent: #00e5ff;
+  --akcent2: #ff4fd8;
+}
+
+body {
+  background-color: rgba(30, 30, 46, 0.8);
+  color: var(--tekst);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("pozadina.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+body.svetla-tema {
+  background-image: none;
+  background-color: #f2f2f7;
+  color: #12121c;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--akcent);
+}
+
+h1 {
+  text-align: center;
+}
+
+a {
+  color: var(--akcent2);
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+nav a {
+  color: var(--tekst);
+  text-decoration: none;
+  padding: 8px 18px;
+  border: 2px solid var(--akcent);
+  border-radius: 999px;
+  transition: all 0.3s;
+}
+
+nav a:hover {
+  background-color: var(--akcent);
+  color: var(--pozadina);
+  transform: translateY(-3px);
+}
+
+button {
+  color: var(--tekst);
+  background-color: transparent;
+  text-decoration: none;
+  padding: 8px 18px;
+  border: 2px solid var(--akcent);
+  border-radius: 999px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+button:hover {
+ background-color: var(--akcent);
+  color: var(--pozadina);
+  transform: translateY(-3px);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  opacity: 0.5;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid var(--akcent);
+  padding: 8px 12px;
+  text-align: left;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
